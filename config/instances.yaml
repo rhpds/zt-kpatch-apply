@@ -5,11 +5,11 @@ virtualmachines:
     cores: 1
     image_size: "40G"
     register_satellite: false
-    packages:
-      - git
-      - cockpit
-      - tmux
-      - vim
+    # packages:
+    # - git
+    # - cockpit
+    # - tmux
+    # - vim
     tags:
       - key: "AnsibleGroup"
         value: "bastions"
