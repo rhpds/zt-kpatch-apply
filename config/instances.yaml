@@ -4,6 +4,7 @@ virtualmachines:
     memory: "4G"
     cores: 1
     image_size: "40G"
+    register_satellite: false
     packages:
       - git
       - cockpit
