@@ -1,10 +1,10 @@
 #!/bin/bash
 
-# WHarris workaround for EPEL 10 being added to RHEL 9 machines from Satellite issue
 # Unregister and register the VM
 subscription-manager clean
 subscription-manager register --activationkey=12-5-22-instruqt --org=12451665 --force
 
+# WHarris workaround for EPEL 10 being added to RHEL 9 machines from Satellite issue
 subscription-manager repos --disable=Red_Hat_RHDP_Labs_Extra_Packages_for_Enterprise_Linux_EPEL_10
 
 echo "exclude=kernel*" >> /etc/yum.conf
